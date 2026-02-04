@@ -23,28 +23,3 @@ pip install -r requirements.txt
 
 python app.py
 
-folder structure
-
-FitnessWebApp/
-│
-├── app.py
-├── requirements.txt
-├── .gitignore
-│
-├── templates/
-│   ├── index.html
-│   ├── workouts.html
-│   ├── diet.html
-│   ├── bmi.html
-│   └── contact.html
-│
-└── static/
-    ├── css/
-    │   └── style.css
-    │
-    ├── js/
-    │   └── script.js
-    │
-    └── images/
-        └── (fitness related images)
-
